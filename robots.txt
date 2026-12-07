@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ivanantoni.github.io/lumbrera/sitemap.xml
